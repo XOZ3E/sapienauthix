@@ -1,8 +1,9 @@
 # Sapienauthix Sentinel: Continuous Edge Behavioral Biometrics
 
-> **Website** [Visit Sapienauthix Website](https://your-sapienauthix-website-link.com) *(Replace with your live URL)*
+> **Website** [Visit Sapienauthix Website](https://spaienauthix.web.app/#technology) 
 
-![dfdsf](6.png)
+
+![desdd](sapienauthix2.png)
 
 
 ---
@@ -37,7 +38,7 @@ The table below outlines the target operating parameters and design assumptions 
 
 ---
 
-![desdd](sapienauthix2.png)
+![dfdsf](6.png)
 
 ## Core Technical Innovations
 
